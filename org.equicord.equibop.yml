@@ -68,7 +68,7 @@ modules:
 
       - type: archive
         url: https://api.github.com/repos/Equicord/Equibop/tarball/v3.3.7
-        dest-filename: equibop-v3.3.7.tar.gz
+        dest-filename: equibop.tar.gz
         sha512: 5b6c60212a67d6c9e3ae740bec0d4672b5f40f67a6ead988c45557bb4f4d9d3e91fe4966a812fef30aa152d1b245f3ff8e2e8340cd2c5b122b1a5a8aad0ec58f
         strip-components: 1
         x-checker-data:
