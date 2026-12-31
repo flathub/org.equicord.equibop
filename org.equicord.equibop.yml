@@ -67,9 +67,9 @@ modules:
         path: startequibop
 
       - type: archive
-        url: https://api.github.com/repos/Equicord/Equibop/tarball/v3.3.8
+        url: https://api.github.com/repos/Equicord/Equibop/tarball/v3.3.9
         dest-filename: equibop.tar.gz
-        sha512: 2fc788e76f0c3adc080230121909dade297026df7660df2a37896c7958a019aa1ecbf8c2f91823e420b3e538b5ec1395b2ea262f0a0645e7393c61c70a86ef61
+        sha512: 9bd3728c6d143a28cff5b9138be9b279070026e132b3908f9e7d87b3bc0bc0941ef02a6827b673530f173eb57e7075c7cdf9fe4c7f9391fdd60497a78a80c4aa
         strip-components: 1
         x-checker-data:
           type: json
@@ -79,9 +79,9 @@ modules:
           is-main-source: true
 
       - type: file
-        url: https://github.com/Equicord/Equibop/releases/download/v3.3.8/node_modules-x64.tar.gz
+        url: https://github.com/Equicord/Equibop/releases/download/v3.3.9/node_modules-x64.tar.gz
         dest-filename: node_modules.tar.gz
-        sha512: 7247b7bda2f426ed81dcd8206aa162876c76c614d7e87847c4f3160e2003a059166c42986416481d04962ef1b5952f83c2fa993ca4df510434f4d1eb9118b06b
+        sha512: a7ecd7c66e25ff1bbeb5392f3a4aa36541fe5d93fa1c53ff6db6be85d3669d1a3bdb0301b67bc4c9df8b3335bc24b14a0412ced40f14903b4c0a87c7319dbc72
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -90,9 +90,9 @@ modules:
           url-query: .assets[] | select(.name == "node_modules-x64.tar.gz") | .browser_download_url
 
       - type: file
-        url: https://github.com/Equicord/Equibop/releases/download/v3.3.8/node_modules-arm64.tar.gz
+        url: https://github.com/Equicord/Equibop/releases/download/v3.3.9/node_modules-arm64.tar.gz
         dest-filename: node_modules.tar.gz
-        sha512: b07c0ae7dc98e6b8050f7175c05813a671c419edc14bc6f8173987545c17766417101c4d88a206919c93593314503c373c6b67cbffe2d87d428a0a5f318e49af
+        sha512: ae6a76d754f3060977474f2c2b33fcd6023f5bcecc5bddfc995f5fe200c89b2e07ba030546a5cf1bb804c5daef6ef301af67fa72eb0140b67ab5995cc736c29f
         only-arches: [aarch64]
         x-checker-data:
           type: json
@@ -137,8 +137,8 @@ modules:
           url-query: .assets[] | select(.name == "bun-linux-aarch64.zip") | .browser_download_url
 
       - type: file
-        url: https://github.com/Equicord/Equibop/releases/download/v3.3.8/org.equicord.equibop.metainfo.xml
-        sha512: 0f321d1bf1c8093f5f9d047979e3d1fc69004198de0e4072b831c70de00cf0cc74dbddd9edb88c2776041467857a9011f44146e868b8468f748bd270327c8ee3
+        url: https://github.com/Equicord/Equibop/releases/download/v3.3.9/org.equicord.equibop.metainfo.xml
+        sha512: aae60aad0dfef6cbec02eb493c313c1d4ea77d511e4a4bd88f8b6e28e9f3c821c2660e5fd9ac4bce63999740c466f18054c48e829403fa3741911d81bc7c2763
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Equicord/Equibop/releases/latest
